@@ -1,5 +1,21 @@
-libinput
-========
+libinput-edge-motion
+===========
+
+This is a version of my other repository with the code cleaned up.
+
+
+
+Building the Clone
+------------------
+The build instructions are identical to the upstream libinput, except you should clone this repository instead:
+```bash
+git clone https://github.com/qwertysd-cmd/libinput-edge-motion/
+```
+
+
+---
+libinput's readme
+=================
 
 libinput is a library that provides a full input stack for display servers
 and other applications that need to handle input devices provided by the
